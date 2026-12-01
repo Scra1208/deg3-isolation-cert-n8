@@ -1,0 +1,9 @@
+name = "Deg3IsolationCertN8"
+version = "0.1.0"
+defaultTargets = ["Deg3Isolation", "Deg3CertN8"]
+
+[[lean_lib]]
+name = "Deg3Isolation"
+
+[[lean_lib]]
+name = "Deg3CertN8"
