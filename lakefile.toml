@@ -1,9 +1,18 @@
 name = "Deg3IsolationCertN8"
 version = "0.1.0"
-defaultTargets = ["Deg3Isolation", "Deg3CertN8"]
+defaultTargets = ["Deg3Isolation", "Deg3CertN8", "Deg3CertN9", "Deg3CertN10", "Deg3CertN10S4U6"]
 
 [[lean_lib]]
 name = "Deg3Isolation"
 
 [[lean_lib]]
 name = "Deg3CertN8"
+
+[[lean_lib]]
+name = "Deg3CertN9"
+
+[[lean_lib]]
+name = "Deg3CertN10"
+
+[[lean_lib]]
+name = "Deg3CertN10S4U6"
